@@ -1,5 +1,9 @@
 # CloudWise Avenue — The Complete Community Platform
 
+## Preview
+
+<img src="./preview.png" alt="Preview screenshot" width="1200" />
+
 > Build a home for your community, events, and courses — all under your own brand.
 
 CloudWise Avenue is a premium, all-in-one community platform designed to maximize member engagement, streamline event management, host beautifully structured courses, and empower creators and businesses with built-in AI agents, native payments, and advanced marketing tools.
