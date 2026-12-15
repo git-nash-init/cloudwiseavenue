@@ -9,6 +9,9 @@ import BrandedAppPage from './pages/BrandedAppPage'
 import DiscoverPage from './pages/DiscoverPage'
 import NotFoundPage from './pages/NotFoundPage'
 import './index.css'
+import { startTimeMachineScroll } from './timeMachineScroll'
+
+startTimeMachineScroll()
 
 const router = createBrowserRouter([
   {
